@@ -1,3 +1,8 @@
+* **Active Scripting**
+
+    _Active Scripting_ is the technology used in Windows to implement component-based scripting support. This technology is no longer being developed by Microsoft but remains supported in current versions of Windows for backward compatibility.
+
+
 * **ECMAScript**
 
     _ECMAScript_ is the standardised scripting language specification upon which implementations of _JavaScript_ are based.
@@ -21,7 +26,7 @@
 
 * **JScript**
 
-    _JScript_ is Microsoft's implementation of _Javascript_. JScript is also an active scripting language compatible with
+    _JScript_ is Microsoft's implementation of _Javascript_. JScript is also an _Active Script_ language compatible with
 _Windows Script Host_ (WSH). This version of JScript is based on _ECMAScript 3_ (ES3) and lacks modern Javascript features such as **JSON** and the `console.log` function. However, these features can be added from a _Windows Script File_ (WSF) by loading external files using the `<script>` tag.
 
     https://en.wikipedia.org/wiki/JScript
@@ -46,7 +51,7 @@ _Windows Script Host_ (WSH). This version of JScript is based on _ECMAScript 3_ 
 
 * **WSH**
 
-    _Windows Script Host_ (WSH) is a language independent host for _Windows Script_ compatible scripting engines such as VBScript and JScript.
+    _Windows Script Host_ (WSH) is a language independent host for Windows _Active Script_ compatible scripting engines such as _VBScript_ and _JScript_.
 
     Microsoft introduced WSH with Windows 98 and continues to include WSH with the current versions, Windows 10 and Windows Server 2016
 
