@@ -1,20 +1,18 @@
-# Glossary
-
 * **ECMAScript**
 
-    _ECMAScript_ is the standardised scripting language specification upon which implementations of JavaScript are based.
+    _ECMAScript_ is the standardised scripting language specification upon which implementations of _JavaScript_ are based.
 
     https://en.wikipedia.org/wiki/ECMAScript
 
 * **JavaScript**
 
-    JavaScript is a popular scripting language often mistakenly confused with _Java_.
+    _JavaScript_ is a popular scripting language sometimes mistakenly confused with _Java_.
 
     https://en.wikipedia.org/wiki/JavaScript
 
 * **JSON**
 
-    _JavaScript Object Notation_ (JSON) is a lightweight data-interchange format. It is easy for humans to read and write. It is easy for machines to parse and generate. It is based on a subset of the JavaScript Programming Language, Standard ECMA-262 3rd Edition - December 1999 (ES3).
+    _JavaScript Object Notation_ (JSON) is a lightweight data-interchange format. It is easy for humans to read and write. It is easy for machines to parse and generate. It is based on a subset of _ECMAScript 3_ (ES3).
     
     https://en.wikipedia.org/wiki/JSON
 
@@ -23,8 +21,8 @@
 
 * **JScript**
 
-    JScript is Microsoft's implementation of Javascript. JScript is also an active scripting language compatible with
-_Windows Script Host_ (WSH). This version of JScript is based on ECMAScript 3 (ES3) and lacks modern Javascript features such as **JSON** and the `console.log` function. However, these features can easily be added by loading dependencies when executing JScript with WSH.
+    _JScript_ is Microsoft's implementation of _Javascript_. JScript is also an active scripting language compatible with
+_Windows Script Host_ (WSH). This version of JScript is based on _ECMAScript 3_ (ES3) and lacks modern Javascript features such as **JSON** and the `console.log` function. However, these features can be added from a _Windows Script File_ (WSF) by loading external files using the `<script>` tag.
 
     https://en.wikipedia.org/wiki/JScript
 
@@ -41,14 +39,14 @@ _Windows Script Host_ (WSH). This version of JScript is based on ECMAScript 3 (E
 
 * **VBScript**
 
-    _Visual Basic Scripting Edition_ (VBScript) is an Active Scripting language developed by Microsoft that is modeled on Visual Basic.
+    _Visual Basic Scripting Edition_ (VBScript) is an _Active Scripting_ language developed by Microsoft that is modelled on Visual Basic.
 
     https://en.wikipedia.org/wiki/VBScript
 
 
 * **WSH**
 
-    _Windows Script Host_ (WSH) is a language independent host for Windows Script compatible scripting engines such as VBScript and JScript.
+    _Windows Script Host_ (WSH) is a language independent host for _Windows Script_ compatible scripting engines such as VBScript and JScript.
 
     Microsoft introduced WSH with Windows 98 and continues to include WSH with the current versions, Windows 10 and Windows Server 2016
 
@@ -57,6 +55,6 @@ _Windows Script Host_ (WSH). This version of JScript is based on ECMAScript 3 (E
 
 * **WSF**
 
-    _Windows Script File_ (WSF) is an xml-based file format used by Windows Script Host (WSH).
+    _Windows Script File_ (WSF) is an XML-based file format used by _Windows Script Host_ (WSH).
 
     https://en.wikipedia.org/wiki/Windows_Script_File
