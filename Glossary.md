@@ -1,19 +1,26 @@
 # Glossary
 
-* ECMAScript
+* **ECMAScript**
 
-* JavaScript
+* **JavaScript**
 
-* JSON
+* **JSON**
 
-* JScript
+    _JavaScript Object Notation_ (JSON) is a lightweight data-interchange format. It is easy for humans to read and write. It is easy for machines to parse and generate. It is based on a subset of the JavaScript Programming Language, Standard ECMA-262 3rd Edition - December 1999 (ES3).
+    
+    https://en.wikipedia.org/wiki/JSON
+
+    http://json.org/
+
+
+* **JScript**
 
     JScript is Microsoft's implementation of Javascript. JScript is also an active scripting language compatible with
-_Windows Script Host_ (WSH). This version of JScript is based on ECMAScript 3 (ES3) and lacks modern Javascript features such as **JSON** and the `console.log` function.
+_Windows Script Host_ (WSH). This version of JScript is based on ECMAScript 3 (ES3) and lacks modern Javascript features such as **JSON** and the `console.log` function. However, these features can easily be added by loading dependencies when executing JScript with WSH.
 
     https://en.wikipedia.org/wiki/JScript
 
-* VBA
+* **VBA**
 
     _Visual Basic for Applications_ (VBA) was introduced with Microsoft Office 97 to enable users to automate and add custom  functionality. VBA support has since been maintained in MS Office for backward-compatibility.
 
@@ -24,14 +31,14 @@ _Windows Script Host_ (WSH). This version of JScript is based on ECMAScript 3 (E
     https://en.wikipedia.org/wiki/Visual_Basic_for_Applications
 
 
-* VBScript
+* **VBScript**
 
     _Visual Basic Scripting Edition_ (VBScript) is an Active Scripting language developed by Microsoft that is modeled on Visual Basic.
 
     https://en.wikipedia.org/wiki/VBScript
 
 
-* WSH
+* **WSH**
 
     _Windows Script Host_ (WSH) is a language independent host for Windows Script compatible scripting engines such as VBScript and JScript.
 
@@ -40,7 +47,7 @@ _Windows Script Host_ (WSH). This version of JScript is based on ECMAScript 3 (E
     https://en.wikipedia.org/wiki/Windows_Script_Host
 
 
-* WSF
+* **WSF**
 
     _Windows Script File_ (WSF) is an xml-based file format used by Windows Script Host (WSH).
 
