@@ -2,7 +2,15 @@
 
 * **ECMAScript**
 
+    _ECMAScript_ is the standardised scripting language specification upon which implementations of JavaScript are based.
+
+    https://en.wikipedia.org/wiki/ECMAScript
+
 * **JavaScript**
+
+    JavaScript is a popular scripting language often mistakenly confused with _Java_.
+
+    https://en.wikipedia.org/wiki/JavaScript
 
 * **JSON**
 
