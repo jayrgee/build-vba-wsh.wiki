@@ -1,6 +1,6 @@
-Maintaining VBA can sometimes be a job requiring special tools...
+There's no longer any need for extreme measures to manage VBA code...
 
 ![vba tools](https://github.com/jayrgee/build-vba-wsh/wiki/vba-tools.jpg)
 
-...or get the job done with build-vba-wsh.
+...now you can get the job done with build-vba-wsh!
 
