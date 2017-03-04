@@ -16,8 +16,20 @@
     
     VBA source code, forms and project references are embedded in a within the given office document file. This can create significant overheads for developers responsible for ongoing support while also attempting to maintain the integrity of the custom application. For example, VBA code within 2 versions of a given office document cannot be compared without first exporting to a text-based format.
 
+    https://en.wikipedia.org/wiki/Visual_Basic_for_Applications
+
 * VBScript
 
 * WSH
 
+    Windows Script Host (WSH) is a language independent host for Windows Script compatible scripting engines such as VBScript and JScript.
+
+    Microsoft introduced WSH with Windows 98 and continues to include WSH with the current versions, Windows 10 and Windows Server 2016
+
+    https://en.wikipedia.org/wiki/Windows_Script_Host
+
 * WSF
+
+    Windows Script File (WSF) is an xml-based file format used by Windows Script Host (WSH).
+
+    https://en.wikipedia.org/wiki/Windows_Script_File
