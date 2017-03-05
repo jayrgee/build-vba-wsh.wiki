@@ -1,6 +1,10 @@
 * **Active Scripting**
 
-    _Active Scripting_ is the technology used in Windows to implement component-based scripting support. This technology is no longer being developed by Microsoft but remains supported in current versions of Windows for backward compatibility.
+    _Active Scripting_ is the technology used in Windows to implement component-based scripting support which enables manipulation of _Automation_ objects such as `Scripting.FileSystemObject`, `Word.Application`, `Excel.Application`,  etc.
+
+    _JScript_ and _VBScript_ are examples of Active Scripting languages.
+
+    Active Scripting pre-dates technologies such as _.NET Framework_ and _PowerShell_ but remains supported in current versions of Windows for backward compatibility.
 
 
 * **ECMAScript**
@@ -15,6 +19,18 @@
 
     https://en.wikipedia.org/wiki/JavaScript
 
+
+* **JScript**
+
+    _JScript_ is Microsoft's implementation of _Javascript_ used by _Internet Explorer_ (IE) prior to IE10.
+
+    JScript is also an _Active Scripting_ language (like _VBScript_) compatible with host environments such as _Internet Information Services_ (IIS) and _Windows Script Host_ (WSH).
+
+    WSH executes a version of JScript based on _ECMAScript 3_ (ES3) that lacks modern Javascript features such as **JSON** and the `console.log` function. However, these features can be added from a _Windows Script File_ (WSF) by loading external files using the `<script>` tag.
+
+    https://en.wikipedia.org/wiki/JScript
+
+
 * **JSON**
 
     _JavaScript Object Notation_ (JSON) is a lightweight data-interchange format. It is easy for humans to read and write. It is easy for machines to parse and generate. It is based on a subset of _ECMAScript 3_ (ES3).
@@ -23,13 +39,6 @@
 
     http://json.org/
 
-
-* **JScript**
-
-    _JScript_ is Microsoft's implementation of _Javascript_. JScript is also an _Active Script_ language compatible with
-_Windows Script Host_ (WSH). This version of JScript is based on _ECMAScript 3_ (ES3) and lacks modern Javascript features such as **JSON** and the `console.log` function. However, these features can be added from a _Windows Script File_ (WSF) by loading external files using the `<script>` tag.
-
-    https://en.wikipedia.org/wiki/JScript
 
 * **VBA**
 
