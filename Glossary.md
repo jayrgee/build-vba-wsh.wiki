@@ -75,18 +75,18 @@
 
     WSF uses the `<script>` tag to allow the combination of scripting languages within a single file, or from external files, for example: 
 
-```xml
-  <job\>
-    <script language="JScript" src="external.js" />
-    <script language="VBScript">
-       MsgBox "hello world (from vb)"
-    </script>
-    <script language="JScript">
-      WSH.echo("hello world (from js)");
-    </script>
-  </job>
-```
+    ```xml
+    <job\>
+      <script language="JScript" src="external.js" />
+      <script language="VBScript">
+        MsgBox "hello world (from vb)"
+      </script>
+      <script language="JScript">
+        WSH.echo("hello world (from js)");
+      </script>
+    </job>
+    ```
 
-    https://en.wikipedia.org/wiki/Windows_Script_File
+   https://en.wikipedia.org/wiki/Windows_Script_File
 
 
