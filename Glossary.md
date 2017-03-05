@@ -26,14 +26,16 @@
 
     JScript is also an _Active Scripting_ language (like _VBScript_) compatible with host environments such as _Internet Information Services_ (IIS) and _Windows Script Host_ (WSH).
 
-    WSH executes a version of JScript based on _ECMAScript 3_ (ES3) that lacks modern Javascript features such as **JSON** and the `console.log` function. However, these features can be added from a _Windows Script File_ (WSF) by loading external files using the `<script>` tag.
+    WSH executes a version of JScript based on _ECMAScript 3_ (ES3) that lacks modern Javascript features such as **JSON** and the `console.log` function. However, these features can easily be added from external files when using a _Windows Script File_ (WSF).
 
     https://en.wikipedia.org/wiki/JScript
 
 
 * **JSON**
 
-    _JavaScript Object Notation_ (JSON) is a lightweight data-interchange format. It is easy for humans to read and write. It is easy for machines to parse and generate. It is based on a subset of _ECMAScript 3_ (ES3).
+    _JavaScript Object Notation_ (JSON) is a lightweight data-interchange format.
+
+    JSON is easy for humans to read and write. It is easy for machines to parse and generate. It is based on a subset of _ECMAScript 3_ (ES3).
     
     https://en.wikipedia.org/wiki/JSON
 
@@ -70,5 +72,7 @@
 * **WSF**
 
     _Windows Script File_ (WSF) is an XML-based file format used by _Windows Script Host_ (WSH).
+
+    WSF uses the `<script>` tag to allow the combination of scripting languages within a single file, or from external files. 
 
     https://en.wikipedia.org/wiki/Windows_Script_File
