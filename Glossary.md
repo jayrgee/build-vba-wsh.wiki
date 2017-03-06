@@ -95,9 +95,10 @@
 
     ```xml
     <job\>
-      <script language="JScript" src="JSON.js" />
+      <script language="JScript" src="json2.js" />
       <script language="JScript">
-        WSH.echo("hello world (from js)");
+        var obj = { name: "thing" };
+        WSH.echo(JSON.stringify(obj));
       </script>
     </job>
     ```
