@@ -7,6 +7,16 @@
     Active Scripting pre-dates technologies such as _.NET Framework_ and _PowerShell_ but remains supported in current versions of Windows for backward compatibility.
 
 
+* **Automation**
+
+
+* **COM**
+
+    _Component Object Model_ (COM) technology in the Microsoft Windows-family of Operating Systems enables software components to communicate.
+
+    https://www.microsoft.com/com
+
+
 * **ECMAScript**
 
     _ECMAScript_ is the standardised scripting language specification upon which implementations of _JavaScript_ are based.
