@@ -1,13 +1,19 @@
 * **Active Scripting**
 
-    _Active Scripting_ is the technology used in Windows to implement component-based scripting support which enables manipulation of _Automation_ objects such as `Scripting.FileSystemObject`, `Word.Application`, `Excel.Application`,  etc.
+    _Active Scripting_ is the technology used in Windows to implement component-based scripting support which enables interaction with _Automation_ objects.
 
     _JScript_ and _VBScript_ are examples of Active Scripting languages.
 
     Active Scripting pre-dates technologies such as _.NET Framework_ and _PowerShell_ but remains supported in current versions of Windows for backward compatibility.
 
+    https://en.wikipedia.org/wiki/Active_Scripting
+
 
 * **Automation**
+
+    _Automation_ is the _COM_-based communication mechanism that allows Windows applications to access and manipulate objects such as `Scripting.FileSystemObject`, `Word.Application`, `Excel.Application`,  etc.
+
+    https://en.wikipedia.org/wiki/OLE_Automation
 
 
 * **COM**
