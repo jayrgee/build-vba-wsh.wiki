@@ -38,11 +38,9 @@
 
 * **JScript**
 
-    _JScript_ is Microsoft's implementation of _Javascript_ used by _Internet Explorer_ (IE).
+    _JScript_ is Microsoft's implementation of _JavaScript_ used by _Internet Explorer_ (IE).
 
     JScript is also an _Active Scripting_ language (like _VBScript_) compatible with host environments such as _Internet Information Services_ (IIS) and _Windows Script Host_ (WSH).
-
-    WSH executes a version of JScript based on _ECMAScript 3_ (ES3) that lacks modern Javascript features such as **JSON** and the `console.log` function. However, these features can easily be added from external files when using a _Windows Script File_ (WSF).
 
     https://en.wikipedia.org/wiki/JScript
 
@@ -116,14 +114,17 @@ Options:
 
     _Windows Script File_ (WSF) is an XML-based file format used by _Windows Script Host_ (WSH).
 
-    The WSF `<script>` tag is used to embed or reference executable script, like the _HTML_ `<script>` tag. For example:
+    The WSF `<script>` tag is used to embed or reference executable script, like the _HTML_ `<script>` tag.
+
+    WSH executes a version of JScript based on _ECMAScript 3_ (ES3) that lacks modern JavaScript features such as **JSON** and the `console.log` function. However, these features can easily be added by referencing external scripts. For example:
 
     ```xml
     <job>
       <script language="JScript" src="lib\json2.js" />
+      <script language="JScript" src="lib\console-log.js" />
       <script language="JScript">
         var o = { name: "My Object" };
-        WSH.echo(JSON.stringify(o));
+        console.log(JSON.stringify(o));
       </script>
     </job>
     ```
