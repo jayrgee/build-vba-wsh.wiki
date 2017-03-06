@@ -91,14 +91,11 @@
 
     _Windows Script File_ (WSF) is an XML-based file format used by _Windows Script Host_ (WSH).
 
-    WSF uses the `<script>` tag to allow the combination of scripting languages within a single file, or from external files, for example: 
+    WSF uses a `<script>` tag that is similar to _HTML_ in that code may be embedded or loaded from an external file. For example:
 
     ```xml
     <job\>
-      <script language="JScript" src="external.js" />
-      <script language="VBScript">
-        MsgBox "hello world (from vb)"
-      </script>
+      <script language="JScript" src="JSON.js" />
       <script language="JScript">
         WSH.echo("hello world (from js)");
       </script>
