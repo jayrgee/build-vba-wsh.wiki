@@ -42,7 +42,7 @@
 
     JScript is also an _Active Scripting_ language (like _VBScript_) compatible with host environments such as _Internet Information Services_ (IIS) and _Windows Script Host_ (WSH).
 
-    https://en.wikipedia.org/wiki/JScript
+    [JScript (MSDN)](https://msdn.microsoft.com/en-us/library/hbxc2t98(v=vs.84).aspx)
 
 
 * **JSON**
@@ -109,6 +109,7 @@ Options:
 
     https://en.wikipedia.org/wiki/Windows_Script_Host
 
+    [Windows Script Host (MSDN)](https://msdn.microsoft.com/en-us/library/9bbdkx3k(v=vs.84).aspx)
 
 * **WSF**
 
