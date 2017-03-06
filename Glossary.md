@@ -22,7 +22,7 @@
 
 * **JScript**
 
-    _JScript_ is Microsoft's implementation of _Javascript_ used by _Internet Explorer_ (IE) prior to IE10.
+    _JScript_ is Microsoft's implementation of _Javascript_ used by _Internet Explorer_ (IE).
 
     JScript is also an _Active Scripting_ language (like _VBScript_) compatible with host environments such as _Internet Information Services_ (IIS) and _Windows Script Host_ (WSH).
 
@@ -36,6 +36,8 @@
     _JavaScript Object Notation_ (JSON) is a lightweight data-interchange format.
 
     JSON is easy for humans to read and write. It is easy for machines to parse and generate. It is based on a subset of _ECMAScript 3_ (ES3).
+
+    JSON support was included with JScript 5.8 (used by IE8). However, _Windows Script Host_ (WSH) uses JScript 5.7 which does not include JSON.
     
     https://en.wikipedia.org/wiki/JSON
 
