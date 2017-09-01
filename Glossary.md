@@ -84,7 +84,7 @@
 
     WSH can be invoked from the command line with the `cscript` command:
 
-    ```
+```
 C:\>cscript
 Microsoft (R) Windows Script Host Version 5.8
 Copyright (C) Microsoft Corporation. All rights reserved.
@@ -105,11 +105,14 @@ Options:
  //T:nn      Time out in seconds:  Maximum time a script is permitted to run
  //X         Execute script in debugger
  //U         Use Unicode for redirected I/O from the console
-    ```
+
+```
+
 
     https://en.wikipedia.org/wiki/Windows_Script_Host
 
     [Windows Script Host (MSDN)](https://msdn.microsoft.com/en-us/library/9bbdkx3k(v=vs.84).aspx)
+
 
 * **WSF**
 
